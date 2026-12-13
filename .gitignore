@@ -1,0 +1,23 @@
+# Dependências e build
+node_modules/
+dist/
+.vite/
+
+# Variáveis de ambiente e chaves
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Cópias compactadas
+*.zip
